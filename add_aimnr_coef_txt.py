@@ -3,8 +3,8 @@
 """给 cfg.txt 末尾追加 AIMNR_COEF_TXT 行（按分辨率自动选择系数文件）。
 
 规则:
-    宽 <= 1920 且 高 <= 1080  -> cnn_coef_GS8_Feature12_32_16_16_1_20261120_1800.txt
-    否则                      -> cnn_coef_GS16_Feature12_32_16_16_1_20261120_1800.txt
+    宽 <= 1920 且 高 <= 1080  -> cnn_coef_GS8_Feature13_32_16_16_1_20261120_1800.txt
+    否则                      -> cnn_coef_GS16_Feature13_32_16_16_1_20261120_1800.txt
 
     cfg.txt 里 "#" 后面的内容全部忽略（注释、以及值后面的说明都不参与解析）。
 
@@ -27,8 +27,8 @@ DRY_RUN = False
 # ===========================================================
 
 
-SMALL_COEF = "../../../test/test_function/cnn_coef_GS8_Feature12_32_16_16_1_20261120_1900.txt"
-LARGE_COEF = "../../../test/test_function/cnn_coef_GS16_Feature12_32_16_16_1_20261120_1900.txt"
+SMALL_COEF = "../../../test/test_function/cnn_coef_GS8_Feature13_32_16_16_1_20261120_1900.txt"
+LARGE_COEF = "../../../test/test_function/cnn_coef_GS16_Feature13_32_16_16_1_20261120_1900.txt"
 SMALL_MAX_W = 1920
 SMALL_MAX_H = 1080
 
